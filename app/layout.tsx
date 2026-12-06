@@ -18,7 +18,7 @@ const APP_URL = getAppUrl()
 
 export const metadata: Metadata = {
   title: 'Ski Lessons for Kids - Summit at Snoqualmie',
-  description: 'Personalized ski lessons for kids ages 6-15. Structured 4-week programs and flexible one-time lessons focused on fun, safety, and steady progression.',
+  description: 'Personalized ski lessons for kids ages 6-15. Structured 4-week small group programs focused on fun, safety, and steady progression.',
   keywords: ['ski lessons', 'kids ski lessons', 'ski instruction', 'Summit at Snoqualmie', 'ski school', 'children skiing', 'ski gear marketplace'],
   authors: [{ name: 'Ski Lessons' }],
   creator: 'Ski Lessons',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     url: APP_URL,
     siteName: 'Ski Lessons',
     title: 'Ski Lessons for Kids - Summit at Snoqualmie',
-    description: 'Personalized ski lessons for kids ages 6-15. Structured 4-week programs and flexible one-time lessons focused on fun, safety, and steady progression.',
+    description: 'Personalized ski lessons for kids ages 6-15. Structured 4-week small group programs focused on fun, safety, and steady progression.',
     images: [
       {
         url: `${APP_URL}/og-image.png`,
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Ski Lessons for Kids - Summit at Snoqualmie',
-    description: 'Personalized ski lessons for kids ages 6-15. Structured 4-week programs and flexible one-time lessons focused on fun, safety, and steady progression.',
+    description: 'Personalized ski lessons for kids ages 6-15. Structured 4-week small group programs focused on fun, safety, and steady progression.',
     images: [`${APP_URL}/og-image.png`],
     creator: '@skilessons', // Update with your Twitter handle if you have one
   },

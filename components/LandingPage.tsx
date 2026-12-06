@@ -147,7 +147,7 @@ export default function LandingPage() {
             
             <p className="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed">
               Personalized ski instruction focused on fun, safety, and steady progression. 
-              Build confidence and skills with structured 4-week programs or flexible one-time lessons.
+              Build confidence and skills with our structured 4-week small group program.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -183,12 +183,12 @@ export default function LandingPage() {
                 <div className="text-sm text-gray-600">Structured progression</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-gray-900 mb-1">2 Hours</div>
-                <div className="text-sm text-gray-600">Per lesson</div>
+                <div className="text-3xl font-bold text-gray-900 mb-1">1 hr 50 min</div>
+                <div className="text-sm text-gray-600">Per lesson · Sundays</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-gray-900 mb-1">Personalized</div>
-                <div className="text-sm text-gray-600">1-on-1 or small groups</div>
+                <div className="text-3xl font-bold text-gray-900 mb-1">$500</div>
+                <div className="text-sm text-gray-600">Per student · small group</div>
               </div>
             </div>
           </div>
@@ -246,7 +246,7 @@ export default function LandingPage() {
                   Get Matched & Schedule
                 </h3>
                 <p className="text-base text-gray-600 leading-relaxed">
-                  We&apos;ll review your submission and contact you to discuss lesson options, scheduling, and answer any questions you have.
+                  Spots are confirmed first-come; I&apos;ll follow up to confirm scheduling and answer any questions you have.
                 </p>
               </div>
             </div>
@@ -284,7 +284,7 @@ export default function LandingPage() {
                   Start Learning & Progress
                 </h3>
                 <p className="text-base text-gray-600 leading-relaxed">
-                  Attend weekly lessons at Summit at Snoqualmie. Watch your child build confidence and skills through our structured 4-week progression program or flexible one-time lessons.
+                  Attend weekly lessons at Summit at Snoqualmie. Watch your child build confidence and skills through our structured 4-week small group progression program.
                 </p>
               </div>
             </div>
@@ -346,7 +346,7 @@ export default function LandingPage() {
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">Personalized Attention</h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                Choose between private 1-on-1 lessons or small group sessions (2-4 kids). Every child gets the attention they need to progress at their own pace.
+                Small group sessions (up to 4 kids) keep classes personal. Every child gets the attention they need to progress at their own pace.
               </p>
             </div>
 

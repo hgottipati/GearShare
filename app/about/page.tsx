@@ -162,7 +162,7 @@ export default function AboutPage() {
                 I believe skiing should be fun first. My approach focuses on building confidence and balance early on, keeping lessons engaging so kids stay excited about skiing, and helping parents see visible progress each week.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Whether it&apos;s a structured 4-week progression program or a flexible one-time lesson, I work to match each child&apos;s age, comfort level, and learning style to create the best possible experience on the slopes.
+                Through a structured 4-week small group progression program, I work to match each child&apos;s age, comfort level, and learning style to create the best possible experience on the slopes.
               </p>
             </div>
 

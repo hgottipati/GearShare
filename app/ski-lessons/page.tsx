@@ -22,7 +22,7 @@ export default function SkiLessonsPage() {
     age: '',
     phone_number: '',
     ski_level: '',
-    lesson_type: '',
+    lesson_type: '4-week-group',
     questions_preferences: '',
     gear_status: '',
   })
@@ -52,11 +52,7 @@ export default function SkiLessonsPage() {
           age: parseInt(formData.age),
           phone_number: formData.phone_number.trim(),
           ski_level: formData.ski_level as 'Beginner' | 'Intermediate' | 'Advanced',
-          lesson_type: formData.lesson_type as
-            | '4-week-private'
-            | '4-week-group'
-            | 'one-time-private'
-            | 'one-time-group',
+          lesson_type: '4-week-group' as const,
           preferred_day: null,
           questions_preferences: formData.questions_preferences.trim() || null,
           gear_status: formData.gear_status as 'ready' | 'need-help',
@@ -84,7 +80,7 @@ export default function SkiLessonsPage() {
         age: '',
         phone_number: '',
         ski_level: '',
-        lesson_type: '',
+        lesson_type: '4-week-group',
         questions_preferences: '',
         gear_status: '',
       })
@@ -123,8 +119,8 @@ export default function SkiLessonsPage() {
                   Thank You! 🎿
                 </h2>
                 <p className="text-gray-600">
-                  Your enrollment form has been received successfully. I&apos;ll review your information
-                  and contact you soon to discuss lesson options and scheduling.
+                  Your enrollment form has been received successfully. Spots are confirmed first-come;
+                  I&apos;ll follow up to confirm.
                 </p>
               </div>
               <button
@@ -156,8 +152,8 @@ export default function SkiLessonsPage() {
                 ✓ Enrollment Open for Session 1
               </p>
               <p className="text-gray-700 mb-3">
-                Session 1 runs January 10, 17, 24, and 30, 2027. Submit this form and I&apos;ll
-                follow up to confirm lesson options and scheduling.
+                Sundays only, starting January 10th (Jan 10, 17, 24, and 31, 2027). Spots are
+                confirmed first-come; I&apos;ll follow up to confirm.
               </p>
             </div>
             <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6 text-left">
@@ -182,44 +178,26 @@ export default function SkiLessonsPage() {
             </div>
 
             <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-6 text-left">
-              <h2 className="text-xl font-semibold mb-4">Lesson Options</h2>
-              <div className="space-y-4">
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <h3 className="font-semibold text-gray-900">
-                      🏔️ 4-Week Progression Program
-                    </h3>
-                    <Link
-                      href="/ski-lessons/program"
-                      className="text-sm text-blue-600 hover:text-blue-700 font-medium"
-                    >
-                      View Program Details →
-                    </Link>
-                  </div>
-                  <p className="text-sm text-gray-600 mb-2">
-                    A structured 4-week course designed for steady, consistent improvement.
-                  </p>
-                  <ul className="text-sm text-gray-700 space-y-1">
-                    <li>• Private (1-on-1) - $640 (1 hr per session)</li>
-                    <li>• Small Group - $440 /ea kid (4 kids max/class)</li>
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    ❄️ Private & Small-Group Lessons
-                  </h3>
-                  <p className="text-sm text-gray-600 mb-2">
-                    One-time lessons you can book as needed.
-                  </p>
-                  <ul className="text-sm text-gray-700 space-y-1">
-                    <li>• Private (1-on-1) - $180</li>
-                    <li>• Small Group - $120 /ea kid (4 kids max/class)</li>
-                  </ul>
-                </div>
-                <p className="text-sm text-gray-600 mt-4">
-                  All group lessons are 2 hrs each 🎿
-                </p>
+              <div className="flex items-center justify-between mb-4">
+                <h2 className="text-xl font-semibold">Lesson Details</h2>
+                <Link
+                  href="/ski-lessons/program"
+                  className="text-sm text-blue-600 hover:text-blue-700 font-medium"
+                >
+                  View Program Details →
+                </Link>
               </div>
+              <ul className="text-sm text-gray-700 space-y-2">
+                <li>
+                  <strong>Small Group</strong> — $500 /student
+                </li>
+                <li>4-week progression course for skill development</li>
+                <li>Sundays only, starting January 10th</li>
+                <li>
+                  All lessons are 1 hr and 50 min, with the last 10 min to wrap up
+                </li>
+                <li>Spots are confirmed first-come; I&apos;ll follow up to confirm</li>
+              </ul>
             </div>
           </div>
 
@@ -368,36 +346,14 @@ export default function SkiLessonsPage() {
                 )}
               </div>
 
-              {/* Lesson Type */}
+              {/* Lesson Type (group only) */}
               <div>
-                <label
-                  htmlFor="lesson_type"
-                  className="block text-sm font-medium text-gray-700 mb-2"
-                >
-                  Lesson Type <span className="text-red-500">*</span>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
+                  Lesson Type
                 </label>
-                <select
-                  id="lesson_type"
-                  value={formData.lesson_type}
-                  onChange={(e) => setFormData({ ...formData, lesson_type: e.target.value })}
-                  className={`w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 ${
-                    validationErrors.lesson_type ? 'border-red-500' : 'border-gray-300'
-                  }`}
-                  required
-                >
-                  <option value="">Select lesson type</option>
-                  <optgroup label="4-Week Progression Program">
-                    <option value="4-week-private">Private (1-on-1) - $640</option>
-                    <option value="4-week-group">Small Group - $440 /ea kid (4 kids max/class)</option>
-                  </optgroup>
-                  <optgroup label="One-Time Lessons">
-                    <option value="one-time-private">Private (1-on-1) - $180</option>
-                    <option value="one-time-group">Small Group - $120 /ea kid (4 kids max)</option>
-                  </optgroup>
-                </select>
-                {validationErrors.lesson_type && (
-                  <p className="mt-1 text-sm text-red-600">{validationErrors.lesson_type}</p>
-                )}
+                <div className="w-full px-3 py-2 border border-gray-200 rounded-md bg-gray-50 text-gray-800">
+                  Small Group — $500 /student · 4-week progression · Sundays starting Jan 10
+                </div>
               </div>
 
               {/* Questions/Preferences */}

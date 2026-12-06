@@ -158,11 +158,7 @@ export function validateSkiLessonForm(formData: {
   // Lesson type validation
   if (!formData.lesson_type) {
     errors.lesson_type = 'Lesson type is required'
-  } else if (
-    !['4-week-private', '4-week-group', 'one-time-private', 'one-time-group'].includes(
-      formData.lesson_type
-    )
-  ) {
+  } else if (formData.lesson_type !== '4-week-group') {
     errors.lesson_type = 'Please select a valid lesson type'
   }
 

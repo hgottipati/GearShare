@@ -25,7 +25,7 @@ const weekPrograms = [
       'Snowplow stop technique',
       'Confidence on gentle slopes',
     ],
-    duration: '2 hours',
+    duration: '1 hr 50 min',
     location: 'Beginner area at Summit at Snoqualmie',
   },
   {
@@ -45,7 +45,7 @@ const weekPrograms = [
       'Linking multiple turns together',
       'Improved balance and coordination',
     ],
-    duration: '2 hours',
+    duration: '1 hr 50 min',
     location: 'Beginner to intermediate slopes',
   },
   {
@@ -65,7 +65,7 @@ const weekPrograms = [
       'Confidence on intermediate terrain',
       'Basic pole planting technique',
     ],
-    duration: '2 hours',
+    duration: '1 hr 50 min',
     location: 'Intermediate slopes (blue runs)',
   },
   {
@@ -85,7 +85,7 @@ const weekPrograms = [
       'Adaptability to different conditions',
       'Foundation for advanced techniques',
     ],
-    duration: '2 hours',
+    duration: '1 hr 50 min',
     location: 'Varied terrain based on skill level',
   },
 ]
@@ -163,16 +163,25 @@ export default function SkiLessonsProgramPage() {
                 <h3 className="font-semibold text-gray-900 mb-2">Program Details</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li>
-                    <strong>Duration:</strong> 4 weeks, 2 hours per lesson
+                    <strong>Duration:</strong> 4-week progression course for skill development
+                  </li>
+                  <li>
+                    <strong>Schedule:</strong> Sundays only, starting January 10th
+                  </li>
+                  <li>
+                    <strong>Lesson length:</strong> 1 hr 50 min (last 10 min to wrap up)
                   </li>
                   <li>
                     <strong>Location:</strong> Summit at Snoqualmie
                   </li>
                   <li>
-                    <strong>Format:</strong> Private (1-on-1) or Small Group (4 kids max/class)
+                    <strong>Format:</strong> Small Group
                   </li>
                   <li>
-                    <strong>Pricing:</strong> Private $640 (1 hr per session) | Small Group $440/ea (4 kids max/class)
+                    <strong>Pricing:</strong> $500 /student
+                  </li>
+                  <li>
+                    <strong>Spots:</strong> Confirmed first-come; I&apos;ll follow up to confirm
                   </li>
                 </ul>
               </div>
@@ -536,8 +545,8 @@ export default function SkiLessonsProgramPage() {
             </div>
             <h2 className="text-2xl font-bold mb-4">Ready to Start Your Ski Journey?</h2>
             <p className="text-blue-100 mb-6 text-lg">
-              Session 1 runs January 10, 17, 24, and 30, 2027. Submit the enrollment form and
-              I&apos;ll follow up about our 4-week progression program.
+              Sundays only, starting January 10th — Small Group $500 /student. Spots are
+              confirmed first-come; I&apos;ll follow up to confirm.
             </p>
             <Link
               href="/ski-lessons"

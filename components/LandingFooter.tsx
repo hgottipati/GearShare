@@ -59,7 +59,7 @@ export default function LandingFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="#" className="text-gray-400 hover:text-white transition-colors text-sm">
+                <Link href="/ski-lessons" className="text-gray-400 hover:text-white transition-colors text-sm">
                   Pricing
                 </Link>
               </li>

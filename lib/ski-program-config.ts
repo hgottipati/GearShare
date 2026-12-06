@@ -13,10 +13,10 @@ export const skiProgramConfig = {
     enrollmentDeadline: '2026-12-28', // December 28, 2026 - Last day to enroll
     name: 'Session 1',
     classDates: [
-      '2027-01-10', // 1st class: January 10, 2027
-      '2027-01-17', // 2nd class: January 17, 2027
-      '2027-01-24', // 3rd class: January 24, 2027
-      '2027-01-30', // 4th class: January 30, 2027
+      '2027-01-10', // 1st class: Sunday, January 10, 2027
+      '2027-01-17', // 2nd class: Sunday, January 17, 2027
+      '2027-01-24', // 3rd class: Sunday, January 24, 2027
+      '2027-01-31', // 4th class: Sunday, January 31, 2027
     ] as string[],
   },
   session2: {

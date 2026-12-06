@@ -117,10 +117,10 @@ export async function notifySkiLessonSubmission(
   }
 ) {
   const lessonTypeLabels: Record<string, string> = {
-    '4-week-private': '4-Week Private ($640)',
-    '4-week-group': '4-Week Small Group ($440/ea)',
-    'one-time-private': 'One-Time Private ($180)',
-    'one-time-group': 'One-Time Small Group ($120/ea)',
+    '4-week-private': '4-Week Private (retired)',
+    '4-week-group': 'Small Group — $500 /student (4-week progression)',
+    'one-time-private': 'One-Time Private (retired)',
+    'one-time-group': 'One-Time Small Group (retired)',
   }
 
   // Email to instructor
@@ -163,7 +163,7 @@ export async function notifySkiLessonSubmission(
     html: `
       <h2>Thank You for Your Interest! 🎿</h2>
       <p>Hi ${parentName},</p>
-      <p>Thank you for submitting the enrollment form for <strong>${participantName}</strong>. I've received your information and will review it shortly.</p>
+      <p>Thank you for submitting the enrollment form for <strong>${participantName}</strong>. I've received your information. Spots are confirmed first-come; I'll follow up to confirm.</p>
       <div style="background-color: #f3f4f6; padding: 15px; border-radius: 8px; margin: 20px 0;">
         <h3 style="margin-top: 0;">Your Submission Summary:</h3>
         <ul>
@@ -173,11 +173,11 @@ export async function notifySkiLessonSubmission(
           <li><strong>Gear Status:</strong> ${submission.gear_status === 'need-help' ? 'Needs Help' : 'Ready'}</li>
         </ul>
       </div>
-      <p>I'll be in touch soon to discuss lesson options, scheduling, and answer any questions you may have.</p>
+      <p>Small Group lessons are $500 /student for the 4-week progression course (Sundays starting January 10th). I'll be in touch soon.</p>
       <p>If you have any urgent questions, feel free to reach out directly.</p>
       <p>Best regards,<br>Your Ski Instructor</p>
     `,
-    text: `Thank you ${parentName} for submitting the enrollment form for ${participantName}. I've received your information and will be in touch soon.`,
+    text: `Thank you ${parentName} for submitting the enrollment form for ${participantName}. Spots are confirmed first-come; I'll follow up to confirm. Small Group is $500 /student for the 4-week progression course (Sundays starting January 10th).`,
   })
 }
 
